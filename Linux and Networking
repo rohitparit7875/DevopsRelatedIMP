@@ -1,0 +1,46 @@
+1. Linux & Networking
+1. What is the difference between process and thread?
+Process: Independent program with its own memory space.
+Thread: Lightweight unit inside a process sharing same memory.
+2. Explain Linux boot process.
+BIOS/UEFI starts system
+GRUB bootloader loads kernel
+Kernel initializes hardware
+systemd/init starts services
+User login screen appears
+3. Important troubleshooting commands in Linux?
+top → CPU/Memory usage
+df -h → Disk space
+free -m → RAM usage
+ps -ef → Running processes
+netstat -tulnp → Network ports
+journalctl → Logs
+4. Difference between grep, awk, and sed?
+grep → Search text
+awk → Pattern scanning & reporting
+sed → Stream editor for modifying text
+5. What is SSH?
+
+SSH (Secure Shell) is a secure protocol used for remote server login and management over port 22.
+
+6. Explain DNS, DHCP, NAT.
+DNS → Converts domain to IP
+DHCP → Automatically assigns IP addresses
+NAT → Translates private IP to public IP
+7. Difference between TCP and UDP?
+TCP	UDP
+Reliable	Faster
+Connection-oriented	Connectionless
+Error checking	No guarantee
+8. What is a load balancer?
+
+A load balancer distributes traffic across multiple servers to improve performance and availability.
+
+9. How do you check CPU, memory, and disk usage?
+CPU → top
+Memory → free -m
+Disk → df -h
+10. Explain CIDR notation.
+
+CIDR represents subnet mask. Example:
+192.168.1.0/24 → 24 bits for network, 8 bits for hosts.
