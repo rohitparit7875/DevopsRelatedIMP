@@ -1,0 +1,30 @@
+2. Networking Basics
+OSI Model
+Layer
+Function
+7 Application
+HTTP, FTP
+6 Presentation
+Encryption
+5 Session
+Session management
+4 Transport
+TCP/UDP
+3 Network
+IP routing
+2 Data Link
+MAC
+1 Physical
+Cable
+TCP vs UDP
+TCP
+UDP
+Reliable
+Fast
+Connection oriented
+Connectionless
+Error checking
+No guarantee
+Examples:
+TCP → HTTP, SSH
+UDP → DNS, Video streaming
