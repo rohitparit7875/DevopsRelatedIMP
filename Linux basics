@@ -1,0 +1,37 @@
+1. Linux Basics
+What is Linux?
+Linux is an open-source operating system used for:
+Servers
+Cloud
+Networking
+Cybersecurity
+DevOps
+Linux File System Important Directories
+Directory
+Purpose
+/etc
+Configuration files
+/home
+User files
+/var
+Logs and variable data
+/bin
+Essential commands
+/opt
+Optional software
+/tmp
+Temporary files
+Important Linux Commands
+Bash
+pwd      # present working directory
+ls       # list files
+cd       # change directory
+mkdir    # create folder
+rm       # remove file
+cp       # copy file
+mv       # move file
+cat      # view content
+grep     # search text
+find     # find files
+top      # system usage
+ps -ef   # running processes
