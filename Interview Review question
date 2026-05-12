@@ -1,0 +1,31 @@
+Interview Questions + Answers
+Q1. Difference between hard link and soft link?
+Hard Link
+Soft Link
+Shares same inode
+Different inode
+Cannot link directory
+Can link directory
+Works if original deleted
+Breaks if original deleted
+Command:
+Bash
+ln file1 hardlink
+ln -s file1 softlink
+Q2. What is inode?
+An inode stores metadata of a file:
+File size
+Owner
+Permissions
+Location on disk
+Q3. What is swap memory?
+Swap is virtual memory used when RAM becomes full.
+Q4. Difference between process and thread?
+Process
+Thread
+Independent program
+Lightweight unit
+More memory
+Less memory
+Separate memory
+Shared memory
