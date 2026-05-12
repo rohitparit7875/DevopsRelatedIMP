@@ -1,0 +1,16 @@
+Linux User Management
+Create user
+Bash
+useradd rohit
+passwd rohit
+Give sudo access
+Bash
+usermod -aG sudo rohit
+Linux Boot Process
+Steps:
+BIOS/UEFI starts
+GRUB bootloader loads
+Kernel loads
+init/systemd starts
+Services start
+Login screen appears
